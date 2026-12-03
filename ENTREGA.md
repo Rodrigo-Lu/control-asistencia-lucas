@@ -2,7 +2,7 @@
 
 ## Enlaces de publicación
 
-- Repositorio público de GitHub: pendiente de crear.
+- Repositorio público de GitHub: https://github.com/Rodrigo-Lu/control-asistencia-lucas
 - Swagger desplegado en Render: pendiente de publicar.
 
 ## Respuesta de investigación
